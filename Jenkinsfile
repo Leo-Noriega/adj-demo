@@ -1,7 +1,7 @@
 pipeline {
     agent any
     environment {
-        PATH = "/opt/homebrew/bin/docker"
+        PATH = "/opt/homebrew/bin:${env.PATH}"
     }
     stages {
         stage('Verificar Docker') {
